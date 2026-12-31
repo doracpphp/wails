@@ -1,8 +1,6 @@
 module changeme
 
-go 1.21
-
-toolchain go1.21.0
+go 1.25.0
 
 require github.com/wailsapp/wails/v2 v2.1.0
 
@@ -31,9 +29,9 @@ require (
 	github.com/wailsapp/mimetype v1.4.1 // indirect
 	golang.org/x/crypto v0.17.0 // indirect
 	golang.org/x/exp v0.0.0-20230522175609-2e198f4a06a1 // indirect
-	golang.org/x/net v0.17.0 // indirect
+	golang.org/x/net v0.19.0 // indirect
 	golang.org/x/sys v0.15.0 // indirect
-	golang.org/x/text v0.14.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
 
 replace github.com/wailsapp/wails/v2 v2.1.0 => ../..
